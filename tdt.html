@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteEstate | Недвижимость будущего</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-bold text-blue-600 tracking-tight">EliteEstate</div>
+            <div class="hidden md:flex space-x-8 font-medium text-gray-600">
+                <a href="#" class="hover:text-blue-600 transition">Купить</a>
+                <a href="#" class="hover:text-blue-600 transition">Аренда</a>
+                <a href="#" class="hover:text-blue-600 transition">О нас</a>
+            </div>
+            <button onclick="alert('Форма связи скоро откроется!')" class="bg-blue-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">
+                Связаться
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero-gradient h-[90vh] flex items-center justify-center text-center text-white px-4">
+        <div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Найдите дом своей <br><span class="text-blue-400">мечты</span></h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200 max-w-2xl mx-auto">Более 10,000 проверенных объектов по всей стране с гарантией юридической чистоты.</p>
+            
+            <div class="bg-white p-2 rounded-2xl shadow-2xl flex flex-col md:flex-row max-w-4xl mx-auto gap-2">
+                <input type="text" placeholder="Город, район..." class="flex-1 px-6 py-4 text-gray-800 focus:outline-none">
+                <select class="px-6 py-4 text-gray-800 bg-white border-x border-gray-100">
+                    <option>Тип жилья</option>
+                    <option>Квартира</option>
+                    <option>Вилла</option>
+                </select>
+                <button onclick="alert('Ищем лучшие варианты...')" class="bg-blue-600 text-white px-10 py-4 rounded-xl font-bold hover:bg-blue-700 transition">
+                    Найти
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-gray-800">Актуальные предложения</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 border border-gray-100">
+                <div class="h-64 bg-gray-200 relative">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6191bcbe10?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover">
+                    <span class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-lg text-sm font-bold">$450,000</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Modern Sky Villa</h3>
+                    <p class="text-gray-500 mb-4"><i class="fas fa-map-marker-alt mr-2"></i>Лос-Анджелес, Калифорния</p>
+                    <div class="flex justify-between border-t pt-4 text-gray-600">
+                        <span><i class="fas fa-bed mr-2 text-blue-500"></i>3 Спальни</span>
+                        <span><i class="fas fa-bath mr-2 text-blue-500"></i>2 Ванны</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 border border-gray-100">
+                <div class="h-64 bg-gray-200 relative">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover">
+                    <span class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 rounded-lg text-sm font-bold">$1,200,000</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Ocean View Estate</h3>
+                    <p class="text-gray-500 mb-4"><i class="fas fa-map-marker-alt mr-2"></i>Майами, Флорида</p>
+                    <div class="flex justify-between border-t pt-4 text-gray-600">
+                        <span><i class="fas fa-bed mr-2 text-blue-500"></i>5 Спален</span>
+                        <span><i class="fas fa-bath mr-2 text-blue-500"></i>4 Ванны</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 border border-gray-100">
+                <div class="h-64 bg-gray-200 relative">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover">
+                    <span class="absolute top-4 left-4 bg-blue-600 text-white px-3 py-1 rounded-lg text-sm font-bold">$280,000</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Minimalist Apartment</h3>
+                    <p class="text-gray-500 mb-4"><i class="fas fa-map-marker-alt mr-2"></i>Нью-Йорк, Манхэттен</p>
+                    <div class="flex justify-between border-t pt-4 text-gray-600">
+                        <span><i class="fas fa-bed mr-2 text-blue-500"></i>1 Спальня</span>
+                        <span><i class="fas fa-bath mr-2 text-blue-500"></i>1 Ванна</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-gray-400">© 2026 EliteEstate. Все права защищены. Сделано с ❤️ для тебя.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
